@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué bici comprar? — Opciones para Pozza</title>
+<style>
+  :root { --ink:#1e1b4b; --muted:#4c4a8a; --skin:#C7D2FE; --lav:#A5B4FC; --vio:#8B5CF6; --deep:#6d28d9; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; color:var(--ink); font-family:"Nunito","Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:linear-gradient(120deg,var(--lav) 0%,#8b8cf8 50%,var(--vio) 100%) fixed; }
+  .deck { height:100%; overflow-y:auto; scroll-snap-type:y mandatory; }
+  section { min-height:100vh; scroll-snap-align:start; display:flex; flex-direction:column; justify-content:center; padding:6vh 6vw; max-width:1100px; margin:0 auto; position:relative; }
+  h1 { font-size:clamp(2.4rem,6.5vw,4.4rem); line-height:1.05; font-weight:800; color:#fff; text-shadow:0 3px 0 rgba(76,29,149,.25); }
+  h2 { font-size:clamp(1.6rem,4vw,2.6rem); margin-bottom:1.2rem; font-weight:800; color:#fff; text-shadow:0 2px 0 rgba(76,29,149,.2); }
+  p.lead { font-size:clamp(1.1rem,2.4vw,1.45rem); color:#eef2ff; margin-top:1rem; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.1rem; }
+  .card { position:relative; overflow:hidden; background:rgba(224,231,255,.72); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+    border-radius:28px; padding:1.3rem 1.4rem; border:2px solid rgba(255,255,255,.55); box-shadow:0 10px 0 rgba(76,29,149,.14); }
+  .card::after { content:""; position:absolute; top:12px; right:16px; width:46px; height:10px; border-radius:99px; background:rgba(255,255,255,.8); transform:rotate(28deg); }
+  .card h3 { font-size:1.15rem; margin-bottom:.3rem; font-weight:800; }
+  .price { color:var(--deep); font-weight:800; font-size:1.12rem; margin-bottom:.5rem; }
+  .card p, .card li { color:var(--muted); font-size:.96rem; line-height:1.45; }
+  .card ul { padding-left:1.1rem; }
+  .tag { display:inline-block; background:var(--vio); color:#fff; font-size:.75rem; font-weight:700; padding:.2rem .65rem; border-radius:99px; margin-bottom:.5rem; }
+  .tag.blue { background:#6366f1; }
+  a { color:var(--deep); font-weight:700; }
+  .panel { background:rgba(224,231,255,.72); border:2px solid rgba(255,255,255,.55); border-radius:28px; padding:.6rem 1.2rem; box-shadow:0 10px 0 rgba(76,29,149,.14); }
+  table { width:100%; border-collapse:collapse; }
+  td, th { padding:.8rem .6rem; border-bottom:2px solid rgba(139,92,246,.18); text-align:left; font-size:1rem; }
+  tr:last-child td { border-bottom:none; }
+  th { color:var(--deep); font-weight:800; }
+  .hint { position:fixed; bottom:14px; right:18px; color:#fff; font-size:.85rem; font-weight:700; opacity:.85; }
+  .small { font-size:.9rem; color:#eef2ff; margin-top:1.2rem; line-height:1.5; font-weight:600; }
+  ol.q li { font-size:1.2rem; margin:.7rem 0 .7rem 1.4rem; font-weight:700; color:var(--ink); }
+  .hero { display:flex; align-items:center; gap:2.5rem; flex-wrap:wrap; }
+  .hero > div { flex:1; min-width:280px; }
+  .avatar { width:clamp(150px,24vw,240px); aspect-ratio:1; border-radius:38%; border:4px solid rgba(255,255,255,.7); box-shadow:0 14px 0 rgba(76,29,149,.2); }
+  .mini { position:absolute; top:4vh; right:5vw; width:56px; height:56px; border-radius:38%; border:3px solid rgba(255,255,255,.7); }
+  .bubble { background:#fff; color:var(--ink); border-radius:22px 22px 22px 6px; padding:.9rem 1.2rem; font-weight:700; margin-top:1.2rem; display:inline-block; box-shadow:0 6px 0 rgba(76,29,149,.15); }
+  .sign { display:flex; align-items:center; gap:.8rem; margin-top:1.6rem; color:#fff; font-weight:700; }
+  .sign img { width:44px; height:44px; border-radius:38%; border:2px solid rgba(255,255,255,.7); }
+</style>
+</head>
+<body>
+<div class="deck">
+
+<section>
+  <div class="hero">
+    <img class="avatar" src="zordon.webp" alt="Zordon">
+    <div>
+      <h1>🚲 ¿Qué bici comprar?</h1>
+      <p class="lead">Opciones para Pozza · Buenos Aires · diciembre 2026</p>
+      <div class="bubble">¡Hola Pozza! Soy Zordon, te armé esta guía 👋</div>
+    </div>
+  </div>
+  <p class="small">Precios en pesos argentinos tomados de tiendas y notas de noviembre–diciembre 2026. Cambian seguido: confirmalos antes de comprar.</p>
+</section>
+
+<section>
+  <img class="mini" src="zordon.webp" alt="">
+  <h2>Primero: ¿para qué la vas a usar?</h2>
+  <div class="panel"><table>
+    <tr><th>Uso principal</th><th>Tipo de bici</th></tr>
+    <tr><td>Ir al trabajo / ciclovías / asfalto</td><td>Urbana o híbrida rodado 28 (700c)</td></tr>
+    <tr><td>Ciudad con pozos + salidas a la tierra</td><td>Mountain bike rodado 29 con horquilla con bloqueo</td></tr>
+    <tr><td>Depto chico / combinar con tren o subte</td><td>Plegable</td></tr>
+    <tr><td>Recorridos largos sin transpirar</td><td>Eléctrica (desde ~$2M)</td></tr>
+  </table></div>
+  <p class="small">Más importante que la marca: <b>el talle del cuadro según tu altura</b>. Probala o pedí la tabla de talles.</p>
+</section>
+
+<section>
+  <img class="mini" src="zordon.webp" alt="">
+  <h2>🏙️ Urbanas / híbridas</h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Recomendada ciudad</span><h3>Raleigh Classic 700C</h3><div class="price">~$525.000 – $570.000</div><p>Simple y confiable. La versión Nexus 3V (cambios internos) casi no requiere mantenimiento.</p></div>
+    <div class="card"><h3>Olmo Camino C20 R28</h3><div class="price">consultar en Mercado Libre</div><p>Aluminio, 14 kg, frenos a disco, 7 cambios Shimano. Trae guardabarros y portaequipaje.</p></div>
+    <div class="card"><h3>Bianchi Roma</h3><div class="price">~$850.000</div><p>Híbrida de mejor nivel, para trayectos más largos.</p></div>
+    <div class="card"><h3>Jamis Citizen 2</h3><div class="price">+$1.100.000</div><p>Urbana con componentes superiores.</p></div>
+    <div class="card"><span class="tag blue">Plegable</span><h3>Raleigh Curve</h3><div class="price">~$530.000</div><p>Para guardar en el depto o subir al tren.</p></div>
+  </div>
+</section>
+
+<section>
+  <img class="mini" src="zordon.webp" alt="">
+  <h2>⛰️ Mountain bikes rodado 29</h2>
+  <div class="grid">
+    <div class="card"><span class="tag blue">Más barata seria</span><h3>Vairo XR 3.0 (freno hidráulico)</h3><div class="price">~$518.000</div><p>Aluminio, 21 velocidades. Marca de bicicletería recomendada. <a href="https://www.naldo.com.ar/rodados/bicicletas/29--?map=category-1%2Ccategory-2%2Crodado" target="_blank" rel="noopener">Naldo</a></p></div>
+    <div class="card"><span class="tag">⭐ Mejor precio/calidad</span><h3>Venzo Raptor 2026</h3><div class="price">~$864.000 – $870.000 contado</div><ul><li>Shimano CUES 2x9</li><li>Frenos hidráulicos Shimano MT200</li><li>Horquilla Suntour con bloqueo, cubiertas Maxxis</li></ul><p><a href="https://biciurbana.com.ar/mountain-bike/3310-venzo-raptor-2x9-full-shimano-cues-nueva-2026-liquidacion.html" target="_blank" rel="noopener">Bici Urbana</a> · <a href="https://www.tiendabike.com.ar/DETALLE/Venzo-Raptor-R29-Negro-Teal-18V-T18-2026/ITEM_ID=8245/tb.aspx" target="_blank" rel="noopener">TiendaBike (Cabildo 3170)</a></p></div>
+    <div class="card"><h3>Venzo Vulcan EX</h3><div class="price">~$1.384.000 (lista)</div><p>12 velocidades Shimano Deore, bloqueo remoto. Para tierra más en serio. <a href="https://venzoargentina.com.ar/product/vulcan/" target="_blank" rel="noopener">Venzo</a></p></div>
+    <div class="card"><span class="tag blue">Marca top</span><h3>Trek Marlin 5 / 6 Gen 3</h3><div class="price">$1.450.000 / $1.850.000</div><p>Muchos talles, mejor reventa. La 6 trae RockShox Judy y CUES 10v. <a href="https://www.trekbikesargentina.com/productos/" target="_blank" rel="noopener">Trek Argentina</a></p></div>
+  </div>
+</section>
+
+<section>
+  <img class="mini" src="zordon.webp" alt="">
+  <h2>✅ Recomendación rápida</h2>
+  <div class="grid">
+    <div class="card"><h3>Solo ciudad</h3><div class="price">Raleigh Classic</div><p>Barata, cómoda y eficiente en asfalto.</p></div>
+    <div class="card"><h3>Todo terreno</h3><div class="price">Venzo Raptor</div><p>Lo que más rinde por la plata: hidráulicos, CUES y horquilla con bloqueo.</p></div>
+    <div class="card"><h3>Gastar en algo top</h3><div class="price">Trek Marlin 6</div><p>Marca, talles y reventa.</p></div>
+  </div>
+  <p class="small">Tips: horquilla <b>con bloqueo</b> si es MTB para ciudad · cubiertas antipinchaduras · sumá candado U, luces y guardabarros al presupuesto.</p>
+</section>
+
+<section>
+  <img class="mini" src="zordon.webp" alt="">
+  <h2>Para afinar la elección</h2>
+  <div class="panel"><ol class="q">
+    <li>¿Uso principal: trabajo, paseo, ejercicio o tierra?</li>
+    <li>¿Presupuesto aproximado?</li>
+    <li>¿Altura? (define el talle)</li>
+    <li>¿Te interesa una eléctrica?</li>
+  </ol></div>
+  <div class="sign"><img src="zordon.webp" alt="">Contale a Nico y afinamos la elección · Zordon</div>
+</section>
+
+</div>
+<div class="hint">Deslizá ↓</div>
+</body>
+</html>
